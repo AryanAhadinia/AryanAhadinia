@@ -7,6 +7,7 @@ This is Aryan. I'm currently master of computer science student at EPFL. My focu
 Notablely, I have contributed to the following open source projects.
 
 - [oracle/wayflow](https://github.com/oracle/wayflow) (during my internship at Oracle)
+- [eth-easl/OpenTela](https://github.com/eth-easl/OpenTela)
 - [persian-calendar/persian-calendar](https://github.com/persian-calendar/persian-calendar)
 
 ### Starting Point
